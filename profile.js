@@ -8,12 +8,9 @@ let bio = "i am a beginner front-end development and i want to learn more about 
 const city = "batumi";
 const isStudent = true;
 const experience = 1 
+age = 27
+console.log (age);
 console.log (typeof firstName);
-console.log (typeof lastName);
-console.log (typeof country);
 console.log (typeof age);
 console.log (typeof isStudent);
-console.log (typeof interests); 
-console.log (typeof bio);
-console.log (typeof city);
-console.log (typeof experience);
+console.log (`my name is ${firstName} ${lastName} and i am from ${country} and i am ${age} years old and i have ${experience} years of experience in front-end development`);
